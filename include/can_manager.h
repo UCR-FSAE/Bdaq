@@ -1,6 +1,7 @@
 #pragma once
 
 #include <elapsedMillis.h>
+#include "data_input.h"
 
 // can things
 #define VEH_RX_PIN 18
@@ -14,5 +15,5 @@ class can_manager {
     void update(elapsedMillis&);
 
     template <typename T>
-    void broadcastIfNew(ADDR, data_input<T>);
+    void broadcastIfNew(ADDR, data_input<T>&);
 };
