@@ -2,7 +2,7 @@
 #include "FLOW.h"
 
 // flow meter calibration: prints raw pulses/sec to determine K-factor
-FLOW flow_meter(29);
+FLOW flow_meter(2);
 
 void setup() {
   Serial.begin(115200);
